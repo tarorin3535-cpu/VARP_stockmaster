@@ -1,0 +1,10 @@
+{
+  "name": "STOCKMASTER",
+  "description": "飲食店向けの丁寧で正確な在庫管理・レシピ・発注・オペレーション支援アプリ",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
